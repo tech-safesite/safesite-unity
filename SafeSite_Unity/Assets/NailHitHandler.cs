@@ -30,6 +30,14 @@ public class NailHitController : MonoBehaviour
 
     public UnityEvent onNailCompleted;
 
+    private Vector3 startingLocalPosition;
+
+
+    private void Awake()
+    {
+        startingLocalPosition = nail.localPosition;
+
+    }
     private void OnTriggerEnter(Collider collision)
     {
         Debug.Log(gameObject.name + " OnCollisonEnter()");
@@ -52,11 +60,16 @@ public class NailHitController : MonoBehaviour
 
         lastHitTime = Time.time;
 
+        if (!canHit)
+            return;
+
         RegisterHit();
     }
 
     private void OnTriggerExit(Collider other)
     {
+    
+
         canHit = true;
     }
 
@@ -81,5 +94,18 @@ public class NailHitController : MonoBehaviour
     {
         Debug.Log("Nail fully hammered");
         onNailCompleted.Invoke();
+    }
+
+    public void ResetNail()
+    {
+        nail.localPosition = startingLocalPosition;
+
+        currentHits = 0;
+        completed = false;
+        canHit = true;
+        lastHitTime = 0f;
+
+        if (nailAudioSource != null)
+            nailAudioSource.Stop();
     }
 }
