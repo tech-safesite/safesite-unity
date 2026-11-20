@@ -16,6 +16,7 @@
     <type fullname="SafeSite.Scenarios.FallingObjects.FallingLoadHandler" preserve="all" />
     <type fullname="SafeSite.Scenarios.FallingObjects.FallingObjectsScenarioController" preserve="all" />
     <type fullname="SimpleWaveTrigger" preserve="all" />
+    <type fullname="StartSnapped" preserve="all" />
     <type fullname="SafeSite.Core.Voiceover.VoiceoverEntry" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Oculus.Interaction, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -47,12 +48,17 @@
     <type fullname="Oculus.Interaction.GrabAPI.PalmGrabConfigurableAPI" preserve="all" />
     <type fullname="Oculus.Interaction.GrabAPI.PinchGrabConfigurableAPI" preserve="all" />
     <type fullname="Oculus.Interaction.Grabbable" preserve="all" />
+    <type fullname="Oculus.Interaction.GrabInteractable" preserve="all" />
     <type fullname="Oculus.Interaction.GrabInteractor" preserve="all" />
     <type fullname="Oculus.Interaction.HandGrab.DistanceHandGrabInteractor" preserve="all" />
     <type fullname="Oculus.Interaction.HandGrab.HandGrabInteractable" preserve="all" />
     <type fullname="Oculus.Interaction.HandGrab.HandGrabInteractor" preserve="all" />
+    <type fullname="Oculus.Interaction.HandGrab.HandGrabPose" preserve="all" />
     <type fullname="Oculus.Interaction.HandGrab.HandGrabStateVisual" preserve="all" />
     <type fullname="Oculus.Interaction.HandGrab.HandGrabUseInteractor" preserve="all" />
+    <type fullname="Oculus.Interaction.HandGrab.Visuals.HandGhost" preserve="all" />
+    <type fullname="Oculus.Interaction.HandGrab.Visuals.HandGhostProvider" preserve="all" />
+    <type fullname="Oculus.Interaction.HandGrab.Visuals.HandPuppet" preserve="all" />
     <type fullname="Oculus.Interaction.HandGrabGlow" preserve="all" />
     <type fullname="Oculus.Interaction.HandJoint" preserve="all" />
     <type fullname="Oculus.Interaction.HandPinchOffset" preserve="all" />
@@ -142,6 +148,8 @@
     <type fullname="Oculus.Interaction.VirtualSelector" preserve="all" />
     <type fullname="Oculus.Interaction.Grab.PoseMeasureParameters" preserve="nothing" serialized="true" />
     <type fullname="Oculus.Interaction.GrabAPI.GrabbingRule" preserve="nothing" serialized="true" />
+    <type fullname="Oculus.Interaction.HandGrab.HandPose" preserve="nothing" serialized="true" />
+    <type fullname="Oculus.Interaction.HandGrab.Visuals.HandJointMap" preserve="nothing" serialized="true" />
     <type fullname="Oculus.Interaction.DistantCandidateComputer`2" preserve="nothing" serialized="true" />
     <type fullname="Oculus.Interaction.DistantPointDetectorFrustums" preserve="nothing" serialized="true" />
     <type fullname="Oculus.Interaction.GrabAPI.PinchGrabConfigurableAPI/PinchThresholds" preserve="nothing" serialized="true" />

@@ -52,7 +52,7 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
     [SerializeField]
     RayInteractable[] selectionLaddersRayInteractors;
 
-    [Header("Teleportation Nodes")]
+    [Header("Accident Objects")]
     [SerializeField]
     private GameObject [] nails;
 
@@ -63,10 +63,22 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
     private Animator accidentLadderAnimator;
 
     [SerializeField]
+    private Rigidbody hammerRB;
+    [SerializeField]
+    private Grabbable hammerGrabComponent;
+
+    [SerializeField]
+    private GameObject slowMotionAudioGroup;
+    [SerializeField]
     private GameObject accidentAudioGroup;
 
     [SerializeField]
-    private float slowMotionTimescale = 0.35f;
+    private float slowMotionTimescale = 0.05f;
+
+    [SerializeField]
+    private float slowmotionTime = 3f;
+    [SerializeField]
+    private float postSlowMotionDelayBeforeBlack = 6f;
 
     // Progress Flags
     private bool ladderTeleportNodeHit = false;
@@ -199,12 +211,16 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         playerRig.transform.transform.parent = ladders[1].transform;
         rigLocomotor.gameObject.SetActive(false);
 
+        Time.timeScale = slowMotionTimescale;
         accidentLadderAnimator.SetTrigger("LadderFall");
 
-        Time.timeScale = slowMotionTimescale;
-        yield return new WaitForSecondsRealtime(4f);
+        DropHammerForAccident();
+        slowMotionAudioGroup.gameObject.SetActive(true);
+        yield return new WaitForSecondsRealtime(slowmotionTime);
+
         Time.timeScale = 1;
-        // Trigger Ladder Animation 
+
+        yield return new WaitForSecondsRealtime(postSlowMotionDelayBeforeBlack);
         ScreenFadeController.Instance.FadeToBlack(0.2f);
 
         // Impact audio / crash 
@@ -212,18 +228,16 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
 
         playerRig.transform.transform.parent = null;
 
-        // hold black for 2.5 seconds
         yield return new  WaitForSeconds(2.5f);
-        // play voiceover broken back
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_broken_back");
-        // wait another 2 seconds 
 
         ResetPlayerToStart();
+        ResetHammer();
         rigLocomotor.gameObject.SetActive(true);
+
         yield return new WaitForSeconds(0.1f);
 
         ScreenFadeController.Instance.FadeOutOfBlack(1f);
-
 
         SetState(ScenarioState.CorrectWayStart);
     }
@@ -314,9 +328,7 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
 
         podiumTeleportNodes[1].SetActive(false);
 
-        yield return VoiceoverHandler.Instance.PlayAndWait(
-            "ladder_move_podium"
-        );
+        yield return VoiceoverHandler.Instance.PlayAndWait("ladder_move_podium");
 
         yield return new WaitUntil(() => podiumPlaced);
 
@@ -380,6 +392,30 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         ladders[1].transform.SetPositionAndRotation(ladders[0].transform.position, ladders[0].transform.rotation);
         ladders[0].SetActive(false);
         ladders[1].SetActive(true);
+    }
+
+    private void DropHammerForAccident()
+    {
+        hammerGrabComponent.enabled = false;
+
+        FindAnyObjectByType<StartSnapped>().DisconnectTimeOut();
+        hammerRB.isKinematic = false;
+        hammerRB.useGravity = true;
+    }
+
+    private void ResetHammer ()
+    {
+ //       FindAnyObjectByType<SnapInteractable>().enabled = true; // TEMP
+
+        hammerRB.linearVelocity = Vector3.zero;
+        hammerRB.angularVelocity = Vector3.zero;
+
+        hammerRB.useGravity = false;
+        hammerRB.isKinematic = true;
+
+        hammerGrabComponent.enabled = true;
+
+        FindAnyObjectByType<StartSnapped>().ConnectTimeOut();
     }
 
     private void ResetPlayerToStart()

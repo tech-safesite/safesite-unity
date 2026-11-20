@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Scenarios/WorkingAtHeight/Scenes/WorkingAtHeight.unity
+    guid: d69cac273f038d24c9a31dd7d29b0389
+  - enabled: 1
     path: Assets/_AppCore/Scenes/Bootstrap.unity
     guid: d8ab61fbe868ce344b8c7da992bc5d30
   m_configObjects:
