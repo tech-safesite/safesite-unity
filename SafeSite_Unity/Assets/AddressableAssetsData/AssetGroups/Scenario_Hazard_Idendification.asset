@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Scenario_Hazard_Idendification
+  m_EditorClassIdentifier: 
+  m_GroupName: Scenario_Hazard_Idendification
+  m_GUID: ab2db96f1cda27a4b8f63f833c26b12b
+  m_SerializeEntries:
+  - m_GUID: 1a115d4e223c9654180057e75b8281ef
+    m_Address: scenario/main
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 431939f064b74df47b196855605b862b, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a38dd63d82e32944e82f21d40642b180, type: 2}
+    - {fileID: 11400000, guid: 237cd7aed98710f41b553a13d3c38d22, type: 2}
