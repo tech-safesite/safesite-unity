@@ -23,6 +23,9 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
     private Transform startingTransform;
 
     [SerializeField]
+    private Transform ladderChoiceStartingTransform;
+
+    [SerializeField]
     private Transform podiumStartingTransform;
 
     [SerializeField]
@@ -171,14 +174,13 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         teleportNodes[0].SetActive(true);
 
         yield return new WaitUntil(() => ladderPickedUp);
-
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_let_go");
 
         yield return new WaitUntil(() => ladderPlaced);
         yield return new WaitForSeconds(.5f); // allow ladder to snap
         SwapToScriptedLadder();
 
-        yield return VoiceoverHandler.Instance.PlayAndWait("ladder_now_climb");
+        yield return VoiceoverHandler.Instance.PlayAndWait("ladder_teleport_up_ladder");
 
         teleportNodes[0].SetActive(false);
         teleportNodes[1].SetActive(true);
@@ -189,6 +191,8 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         teleportNodes[1].SetActive(false); // Temp until climbing decided 
 
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_take_hammer_out");
+
+        yield return VoiceoverHandler.Instance.PlayAndWait("pick_up_hammer");
         //yield return VoiceoverHandler.Instance.PlayAndWait("ladder_fingers_touch");
         nails[0].SetActive(true);
 
@@ -227,11 +231,13 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         accidentAudioGroup.SetActive(true);
 
         playerRig.transform.transform.parent = null;
+        yield return VoiceoverHandler.Instance.PlayAndWait("ladder_accident_shout");
+
 
         yield return new  WaitForSeconds(2.5f);
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_broken_back");
 
-        ResetPlayerToStart();
+        ResetPlayerToLadderChoiceStart();
         ResetHammer();
         rigLocomotor.gameObject.SetActive(true);
 
@@ -278,7 +284,7 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         ScreenFadeController.Instance.FadeOutOfBlack(.3f);
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_teleport_onto_podium");
 
-        ResetPlayerToPodiumStart();
+//        ResetPlayerToPodiumStart();
 
         ladderChoicesRoot.SetActive(false);
 
@@ -382,7 +388,7 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_safety_message");
         yield return new WaitForSeconds(.5f);
 
-        yield return VoiceoverHandler.Instance.PlayAndWait("ladder_until_it_does");
+       // yield return VoiceoverHandler.Instance.PlayAndWait("ladder_until_it_does");
 
         // Return to Main menu 
     }
@@ -433,6 +439,15 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
             podiumStartingTransform.rotation
         );
     }
+
+    private void ResetPlayerToLadderChoiceStart()
+    {
+        rigRoot.SetPositionAndRotation(
+            ladderChoiceStartingTransform.position,
+            ladderChoiceStartingTransform.rotation
+        );
+    }
+
 
     private void ResetAllNails()
     {

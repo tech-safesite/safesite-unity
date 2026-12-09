@@ -17,119 +17,123 @@ MonoBehaviour:
     englishSubtitles: "Hey, there\u2019s a few nails sticking out of the temporary
       guardrail upstairs, the last lad didn\u2019t do it properly. I need you to
       grab a ladder and hammer them in."
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 64b19b427da18ee428568a5653e1dac3, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 296fc12259f60234898a4a35859208b0, type: 3}
   - id: ladder_teleport
     englishSubtitles: Teleport to the blue circle you see on the ground.
-    englishAudio: {fileID: 8300000, guid: 12dcbf4034bbd944ab18554952a55ab8, type: 3}
+    englishAudio: {fileID: 8300000, guid: 187838f88a40bab49bfb05503441db58, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 7522610d9b1bd764da1c35bff0f26c1f, type: 3}
+  - id: teleport_instruction
+    englishSubtitles: You can take the headset off now.
+    englishAudio: {fileID: 8300000, guid: 94c1a49388b062a49919fb3bedfcb7cf, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 94c1a49388b062a49919fb3bedfcb7cf, type: 3}
   - id: ladder_pick_up_ladder
     englishSubtitles: Bend down and pick up the ladder
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 0563470c8aea89543aea16b9071046a0, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 6acbe8528b61f3548b41d0a80cc05812, type: 3}
   - id: ladder_let_go
     englishSubtitles: Put your hand out and let the ladder go.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: d7ca0dff77cdef0438382c601a58e5ec, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
-  - id: ladder_now_climb
-    englishSubtitles: Now climb the ladder
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    romanianAudio: {fileID: 8300000, guid: 9a72ab5fea11cc24686f45521558120e, type: 3}
+  - id: ladder_teleport_up_ladder
+    englishSubtitles: Now teleport onto the ladder.
+    englishAudio: {fileID: 8300000, guid: d7454bbd84f480648a540b3df9e655b0, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: c474bc22aa2bcf64a941bb885c91c279, type: 3}
   - id: ladder_take_hammer_out
     englishSubtitles: 'Perfect, now take the hammer out of your tool belt. Your toolbelt
       is what you see when you look down, reach your hand down and pick-up the hammer. '
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 34d00496ccb47c24f832fd44d0e9a0a8, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
-  - id: ladder_fingers_touch
-    englishSubtitles: 'Make sure all your fingers touch when picking up the hammer. '
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    romanianAudio: {fileID: 8300000, guid: ce3f073e44fc70c4c837ddc65a73649a, type: 3}
+  - id: pick_up_hammer
+    englishSubtitles: Reach down and pick up the hammer.
+    englishAudio: {fileID: 8300000, guid: 2c6b03431c47f484ead78a33e2564251, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 2427d308151ff784bbccd38d82ba0471, type: 3}
+  - id: dont_have_all_day
+    englishSubtitles: Come on we dont have all day!
+    englishAudio: {fileID: 8300000, guid: 65468b799aff8d7499dae3401b69845b, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 619dce31525622a4c9576af9bdba0324, type: 3}
   - id: ladder_accident_shout
     englishSubtitles: "Hey! We need help over here. There\u2019s been an accident!"
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 6237b9e9757b3d94c94c8e6c19ca2a92, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 036a9b24d1d309a478a5c62c3089d09d, type: 3}
   - id: ladder_broken_back
     englishSubtitles: "You\u2019ve broken your back. You may never walk again."
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: e50c0fd094e3e81489ac6a2fe4c4c3d2, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 666da613b5a627b4c80c800779f8c4a7, type: 3}
   - id: ladder_correct_way_intro
     englishSubtitles: "That\u2019s exactly how people get seriously injured or even
       killed on-site. What were you thinking using that ladder and leaning over like
       that?"
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 7984bbe8be38a7b44ab493f425a12c36, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 580cc0bece0c99b4e9feeb116bd27876, type: 3}
   - id: ladder_wrong_choice
     englishSubtitles: Not this one.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 20be4d96e80abb94793e1da319196450, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: a27a6a022eae6664ea7d9570067ba860, type: 3}
   - id: ladder_correct_choice
     englishSubtitles: "Perfect, that\u2019s the correct one."
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 8d55ecb8d66cbcd46b7aedc4bfd15bfd, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 6942b383ed3d94c4aa7c5164979e0e99, type: 3}
   - id: ladder_teleport_onto_podium
     englishSubtitles: Teleport on top of the podium ladder.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 8d228d4b0409b6e4396f241525a6b1aa, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 0327d9e952c992e4b975dd4fb025186e, type: 3}
   - id: ladder_close_gate
     englishSubtitles: Now close the guardrail behind you before working.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 93c20d4d9547c11458b6835a58db80c3, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 49c5a0d6e71c4554b82de4b2af0fbdd5, type: 3}
   - id: ladder_reposition_intro
     englishSubtitles: "Before we hammer in the last nail, let\u2019s think about
       what happened when we reached over the last time. Turn around, teleport off
       the podium and place it where you see the blue outline."
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 276771d4f3ac1a0408b49d6672d59675, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: d21f7694a052bce46986cd0ef5f167c9, type: 3}
   - id: ladder_move_podium
     englishSubtitles: Now pick up the ladder and place it in its new spot.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 44f74a20836e0fc469cbd37b85da9d17, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: c7988b3c6727c8f4ab0078e7b5970b71, type: 3}
+  - id: teleport_podium_2
+    englishSubtitles: Teleport on top of the podium ladder
+    englishAudio: {fileID: 8300000, guid: 31b4499b50ba3644b9864d1a53b39e72, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: a1c429d4ba8533c4f91def4a42a0b164, type: 3}
   - id: ladder_close_gate_again
     englishSubtitles: Now close the guardrail behind you again before working.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: e58f0c5c5803de64b9150914e0445cad, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: ba16afa43a52abf4eb98b9a9b7cc2433, type: 3}
   - id: ladder_correct_complete
     englishSubtitles: "Perfect. Now that\u2019s how you do it properly."
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: ecdf286a08d171d46a56a898b7b6dbf6, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
-  - id: ladder_safety_message
-    englishSubtitles: When working at height it only takes a split-second for something
-      to go wrong and that to be the last thing you do standing up.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
-    romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: 980301ec34c2942489994ae34169ec73, type: 3}
   - id: ladder_until_it_does
     englishSubtitles: "Everyone thinks it\u2019ll never happen to them. Until it
       does."
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 556a93523d8b0a5499f686f5ff9599d1, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: a823f719d2d026143aa7922b2c67986a, type: 3}
   - id: ladder_safety_message
     englishSubtitles: When working at height it only takes a split-second for something
       to go wrong and that to be the last thing you do standing up.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
+    englishAudio: {fileID: 8300000, guid: 556a93523d8b0a5499f686f5ff9599d1, type: 3}
     romanianSubtitles: 
-    romanianAudio: {fileID: 0}
-  - id: ladder_headset_off
-    englishSubtitles: You can take the headset off now.
-    englishAudio: {fileID: 8300000, guid: 86fe4365ef48cc443a46a45f589a6054, type: 3}
-    romanianSubtitles: 
-    romanianAudio: {fileID: 0}
+    romanianAudio: {fileID: 8300000, guid: a823f719d2d026143aa7922b2c67986a, type: 3}
