@@ -3,7 +3,17 @@ guid: 53e29c4815350c041aeb0662ca56aae6
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MI_RaodBlock01
+    second: {fileID: 2100000, guid: 211b4bbe8486f9c4cac8c79e3369bddf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong85
+    second: {fileID: 2100000, guid: 62f042217a9b581428976bfc6bffa338, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

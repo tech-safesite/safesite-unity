@@ -20,6 +20,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6ee8da998bf8d143b5f80b51c902460
+    m_Address: Assets/_Scenarios/HazardIdendification
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 431939f064b74df47b196855605b862b, type: 2}
   m_SchemaSet:

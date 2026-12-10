@@ -4,8 +4,6 @@ using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
 namespace SafeSite.Core.XR
 {
-
-
     public class DropOnlySocketInteractor : XRSocketInteractor
     {
         public override bool CanSelect(IXRSelectInteractable interactable) // Another subclass...
