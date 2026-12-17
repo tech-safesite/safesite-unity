@@ -17,6 +17,7 @@ namespace SafeSite.Scenarios.IdentifyingHazards
         [Header("Panels")]
         [SerializeField] private GameObject overallResultsPanel;
         [SerializeField] private GameObject individualResultsPanel;
+        [SerializeField] private GameObject resultsPanel;
 
         [Header("Panels")]
         [SerializeField] private TMP_Text hazardNumberText;
@@ -25,8 +26,12 @@ namespace SafeSite.Scenarios.IdentifyingHazards
         [SerializeField] private Image hazardImage;
         [SerializeField] private Image resultIcon;
 
-        [SerializeField] private Sprite[] resultIconSprites; 
+        [SerializeField] private Sprite[] resultIconSprites;
 
+        [Header("Final Results")]
+        [SerializeField] private GameObject finalResultsPanel;
+        [SerializeField] private TMP_Text finalScoreText;
+        [SerializeField] private TMP_Text finalIncorrectFlagsText;
 
 
         public void ShowResults(HazardInteractable[] selectableObjects, int hazardsFound, int totalHazards, int inCorrectFlags)
@@ -71,12 +76,14 @@ namespace SafeSite.Scenarios.IdentifyingHazards
         {
             individualResultsPanel.SetActive(false);
             overallResultsPanel.SetActive(true);
+            finalResultsPanel.SetActive(false);
         }
 
         public void ShowIndividualHazard (HazardInteractable hazard, int hazardNumber, int totalHazards)
         {
             overallResultsPanel.SetActive(false);
             individualResultsPanel.SetActive(true);
+            finalResultsPanel.SetActive(false);
 
             hazardNumberText.text = $"HAZARD {hazardNumber} / {totalHazards}";
 
@@ -88,5 +95,18 @@ namespace SafeSite.Scenarios.IdentifyingHazards
 
             resultIcon.sprite = hazard.IsFlagged ? resultIconSprites[0] : resultIconSprites[1];
         }
+
+        public void ShowFinalResults(int hazardsFound, int totalHazards, int incorrectFlags)
+        {
+            overallResultsPanel.SetActive(false);
+            individualResultsPanel.SetActive(false);
+            finalResultsPanel.SetActive(true);
+
+            finalScoreText.text = $"{hazardsFound} / {totalHazards}";
+
+            finalIncorrectFlagsText.text =  $"You flagged {incorrectFlags} things that weren't hazards.";
+        }
     }
+
+ 
 }

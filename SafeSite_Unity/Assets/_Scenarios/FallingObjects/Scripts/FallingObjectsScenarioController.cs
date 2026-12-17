@@ -90,14 +90,15 @@ namespace SafeSite.Scenarios.FallingObjects
         [SerializeField]
         private float postAccidentSettleTime;
 
-        [Header("Banksman")]
+        [Header("Waving To Banksman")]
 
 
         [SerializeField]
         private BanksmanController banksmanController;
 
-        [SerializeField]
-        private GameObject temp_WaveTrigger;
+        [SerializeField] private HandGestureHandler raisedHandGesture;
+
+        private bool gestureConfirmed;
 
         [Header("Crane")]
         [SerializeField]
@@ -115,28 +116,22 @@ namespace SafeSite.Scenarios.FallingObjects
 
         private void OnEnable()
         {
-            //  finalTeleportNodeReached.AddListener(returnTeleportNodes[1].GetComponent<TeleportationAnchor>().activated);
-            // returnTeleportNodes[1].GetComponent<TeleportationAnchor>().teleporting.AddListener(finalTeleportNodeReached);
             socketWrapper.WhenSelect.AddListener(DrillStore);
+            raisedHandGesture.onGestureConfirmed.AddListener(OnGestureConfirmed);
         }
 
         private void OnDisable()
         {
-
+            socketWrapper.WhenSelect.RemoveListener(DrillStore);
+            raisedHandGesture.onGestureConfirmed.RemoveListener(OnGestureConfirmed);
+            raisedHandGesture.DisableGesture();
         }
 
         private void Awake()
         {
-            // Null on the Meta OVR rig, which has no InteractionStateManager; SetInteractionMode skips it.
-            interactionStateManager = FindFirstObjectByType<InteractionStateManager>(
-            FindObjectsInactive.Include);
-        }
-
-        private void OnDestroy()
-        {
-            socketWrapper.WhenSelect.RemoveAllListeners();
 
         }
+
         private void Start()
         {
             // Works on either rig: the Meta OVR rig if the scene has one, else the serialized PlayerRig.
@@ -320,10 +315,14 @@ namespace SafeSite.Scenarios.FallingObjects
             VoiceoverHandler.Instance.PlayVoiceOver("correct_wave_to_banksman");
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
 
-            temp_WaveTrigger.SetActive(true);
+            //   temp_WaveTrigger.SetActive(true);
+            gestureConfirmed = false;
+            raisedHandGesture.EnableGesture();
 
-            yield return new WaitUntil(() => banksmanController.GetHandWave());
-            temp_WaveTrigger.SetActive(false); // incase
+            yield return new WaitUntil(() => gestureConfirmed);
+
+           // yield return new WaitUntil(() => banksmanController.GetHandWave());
+         //   temp_WaveTrigger.SetActive(false); // incase
 
             banksmanController.TurnTowardPlayerAndWave();
 
@@ -396,6 +395,11 @@ namespace SafeSite.Scenarios.FallingObjects
                 interactionStateManager.SetMode(mode);
         }
 
+        private void OnGestureConfirmed()
+        {
+            gestureConfirmed = true;
+        }
+
         ////////// Public for External Calls / Events
         // Seems bloated....Maybe bring all externally elements in as events and remove any outside wiring...
         public void IntroFinished()
@@ -416,6 +420,9 @@ namespace SafeSite.Scenarios.FallingObjects
         public void DrillStore()
         {
             Debug.Log("DrillStore() Being Called");
+            if (currentState != ScenarioState.WrongWay_PickupDrill)  
+                return;
+
             SetCurrentScenarioState(ScenarioState.WrongWay_ReturnWithDrill);
         }
 

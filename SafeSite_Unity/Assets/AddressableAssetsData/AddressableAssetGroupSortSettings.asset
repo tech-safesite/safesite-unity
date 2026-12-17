@@ -13,6 +13,11 @@ MonoBehaviour:
   m_Name: AddressableAssetGroupSortSettings
   m_EditorClassIdentifier: 
   sortOrder:
+  - 39d0c7f3516a0a94c91ce103e4086039
+  - c82ed93fc981c524ea11cd75740f35f9
+  - 8bb30977cbd7fe848aba9575c7cb2ac3
+  - ab2db96f1cda27a4b8f63f833c26b12b
+  - cecc05a1163ad1d439b6d2e4409186d7
+  - 86ed9d2bbdfcb9045ae980ff16844a79
   - b205882fdb7798d4381b6b5a9471abb7
   - c58b6a536b385e84f9f7925c9a248302
-  - 026f673b512bd4c4990669a27840ae34

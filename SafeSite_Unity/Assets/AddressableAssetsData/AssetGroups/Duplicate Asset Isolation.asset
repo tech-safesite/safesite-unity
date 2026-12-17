@@ -1,0 +1,817 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Duplicate Asset Isolation
+  m_EditorClassIdentifier: 
+  m_GroupName: Duplicate Asset Isolation
+  m_GUID: c82ed93fc981c524ea11cd75740f35f9
+  m_SerializeEntries:
+  - m_GUID: 023130cd6ed76694980f143dee080e3f
+    m_Address: Assets/_AppCore/Materials/Placeholder Materials/tumblr_nknjpu1kd51tkj61lo2_r1_1280.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02de1a98cb4bdb54d80e7a332cefe8a0
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Audio/Content/Interaction_Locomotion_SnapTurn_Right.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 063f7a502a7e06e428090710e8286b2b
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/OculusTouchForRift/touchController_albedo.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0969e6e58d7a44f479c04b737890faf4
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Audio/Content/Interaction_Locomotion_SnapTurn_Left.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 099a76900c67577498a4e81d119935d6
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/HotspotMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b20c39cb4d496a4a94ebad886c4fd1d
+    m_Address: Assets/Settings/LightingTest)low.lighting
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b567a7c6d47e774ca65c81546f02af5
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/OVRHand_R.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f741d16ab60c3840a8316b2dc6224e3
+    m_Address: Assets/_AppCore/UI/Logos/1 w_slogan.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12b3868a8b2397c478df533e592b2996
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Materials/Rebar.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 12e0d551f2089fc4380c1368a69a3512
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Animation/MetaQuestTouchPlusLeftAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 13f92dc3773e94e4bb99958bbd939c29
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/OVRHand_L.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15789b1bb1162264bb9208a2b6e7517d
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Belt_Dirt_001.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ee82d2d63daf8b4c93040e331f8e801
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/DefaultSettings/PoseDetection/DefaultThumbFeatureStateThresholds.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21975a64d96b75d479d8512eda1804fa
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag01_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23a88ea074e6e0a469d34532d0f9ef4a
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/Tarp_01_NRM.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 245c99f2e98e0e144887ba52400fb17d
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag03_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 247a5ac611cafa646aed83941d51f783
+    m_Address: Assets/_AppCore/Materials/Placeholder Materials/ExclusionZone_temp.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25b5eb0761edb6346b0b3444af76b55e
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/OculusTouchForQuest2_Right.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2771258a413ee134ab18726bc0362e4d
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPro/controller_l_lo_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ab8149ec4775284bada96c1b85b4a09
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Materials/URP/Prototype_512x512_White.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b1aaafc31655024394d83dc00911c1c
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/MetaQuestTouchPlus_Left.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b9768cc0be08784b91b7da60696ba29
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/MetaQuestTouchPro_Left.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ea89d6e4d9c45940908e3f337989a9a
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Materials/MetaQuestTouchPlusLeft_Material.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2eafca003b49e394791b3a795aee7a44
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/Dumpster_NRM.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fadc56f841e8224ea1ff539811fc765
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProLeft_Material.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fcf92024f2150c4c8d48265be12db70
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Belt_Dirt_Diffuse.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31321ba15b8f8eb4c954353edc038b1d
+    m_Address: Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32fbc8bcebb64584da5868aeeb086cda
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/OculusTouchForQuestAndRiftS_Left.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36e335017ad71d54fbb10842863188ae
+    m_Address: Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/FallbackShader.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3753e69cc1c44914ab150b015ea04b99
+    m_Address: Assets/Samples/XR Interaction Toolkit/3.6.0/Hands Interaction Demo/DemoAssets/Textures/Play.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37ba10a26a648144fa2390c8adfb2c8a
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/OculusTouchForQuestAndRiftS_Right.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 398f6158c6fc2d145894d703fe9b06a2
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Models/Construction
+      Tools & Equipment/SM_ElectricDrill_01a.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3abd38e0d18db6c49b2c96961d69d024
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/batteryIndicator_mat.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c08ce434693a4740bb5d256ffa5f8d1
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/Animation/OculusTouchRiftLeftAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d03f0cc40bd94046bbabd64e26ed601
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Shaders/OculusRayCursor.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3dc9b36eb85fa424489d9d859f737ab4
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/OculusCursorMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3eea87b91f85d324797846a5c54875b0
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPlus/MetaQuestTouchPlus_Right_BaseColor_AO_AlphaRoughness.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f974d61f39a79c408d54b32f31f186c
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/Animation/OculusTouchQuestAndRiftSRightAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4005ec4dc7a14dd408f4b8f39b8a9937
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPro/batteryIndicatorTexture32.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4084a843b9ef6af45a63b7163f9fbefb
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Materials/URP/Prototype_512x512_Grey4.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44ae09ed76086b14e82d37feb30c7650
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Textures/prototype_512x512_normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4586bbc8f000620428a7a2c0ff17013b
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/TunnelingEffect.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 46508694bc1ee9744b6733838100325d
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/Tarp_01_ALB.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a0124413f6c41543a1bdffc9f0fe78c
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Audio/Content/Interaction_Locomotion_Exit.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a8e946ed663e4a4db0f537e2965635d
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/Animation/OculusTouchQuest2LeftAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4aa4a1b9a03d9b54d80515831235fbe9
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Textures/Reticle-Circle.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4afa0c4499ad8e04b8bc89ecd5c4dc8f
+    m_Address: Assets/StoreAssets/pete/source/HighlightArrowHover.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4da77ccaa334a3e45961430811956356
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Animation/MetaQuestTouchProRightAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e2a6b20a6f831c4daf4373fb291d984
+    m_Address: Assets/_AppCore/Materials/Placeholder Materials/ExclusionZoneRed_temp
+      1.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ec4ccf394b2df141b86521e0d77b970
+    m_Address: Assets/StoreAssets/pete/textures/Ch17_1001_Diffuse.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f4594d3823cc9e4ea68ebb1e27310da
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Audio/Content/Interaction_Locomotion_Enter.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50419a5984241f243bebb724066861a0
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/ElectricDrill_NRM.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 517a3908757eff247a11162f09aef3a3
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/Dumpster_ALB.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 528296ec8cb7e9e4b836b8aa1197aa98
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/Materials/pasted_touchPBS_MAT.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b4332698f5f049448afcabf6ea8d1da
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/BrickPaletteStack_01_NRM.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e88a93148f69984e968ecc92408960f
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Materials/URP/Prototype_512x512_Pink.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f5af52fba4fd8247bfd5c491ae70218
+    m_Address: Assets/_AppCore/Models/DeWalt_DWST1_75552_Multi_Purpose_Tool_Belt_Dusty_Set_fbx_base.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fc501baafd972045b2940ef57123799
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag03_Dirt_Diffuse.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62a9d09916ac8bf4ba30ba4803d3503a
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/Animation/OculusTouchQuest2RightAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63d10a535aa014c4f9e3f04185131351
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/OpenXRLeftHand.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6418748e9d0ad7644ae0f0586c655804
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPlus/MetaQuestTouchPlus_Left_BaseColor_AO_AlphaRoughness.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66bfce51380be104e81e990f3c96d6ad
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Belt_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67be4f15fa1af0c4486fedbfeb87774c
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Textures/fingers_glow_mask.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 697d9a99ae3c7784bbef700ed300a1ca
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/OculusHandWire.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6bfbc363ed4e0ad4e8f7e1c38dcacbe1
+    m_Address: Assets/_AppCore/Materials/Placeholder Materials/Glass_temp.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c668947b42d45849b368260ecd02170
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Materials/Dumpster.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f7c6f3653cb75c42a99fa54387a8ea6
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag01_Specular.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f8586c2130d51d42beafeea7a172b9d
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/Rebar_ALB.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fce4d906dba56f4bb507682dbb5b81d
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProRight_Material.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 700142580560ace4cbddcacbae9ae39b
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/OpenXRRightHand.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74496251b4f3021438b7994466ec977f
+    m_Address: Assets/StoreAssets/pete/textures/Ch17_1002_Diffuse.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76f6075ec84afca46b2a5e5b3bfdf8ce
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/Materials/OculusTouchForRift_Material.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a09156e878e9534589b795c65f8a611
+    m_Address: Assets/_AppCore/Materials/Placeholder Materials/White Concrete_temp.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a92e082862bf6249b332887bfa5a92a
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Audio/Content/Interaction_Locomotion_Declined.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c03a1f52a4ed51428913c25ec54afc0
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/OculusRayMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8045a086e8d28e94da26379c6806ab8b
+    m_Address: Assets/Samples/XR Interaction Toolkit/3.6.0/Hands Interaction Demo/DemoAssets/Textures/UIIconTeleport.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8083b51aac07f7f4dad4a7f6878b97e3
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Prefabs/HandGrab/OpenXRGhost-HandLeft.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 816e2ca65053d654a8d7e82461e91f45
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Animations/Locomotion/SelectHospot.anim
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8547ec39534635c4289065e5c5033f43
+    m_Address: Packages/com.unity.probuilder/Content/Shader/Standard Vertex Color.shadergraph
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 861b20ca85989784692ae31aa9c089fb
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag01_Dirt_Diffuse.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 861c253c01be7f7489f64e9ac001a10c
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/OculusHandPinchMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b470e0c4b48d474c9a42d7f661d48c7
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/DefaultSettings/PoseDetection/DefaultFingerFeatureStateThresholds.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b83018900d13bb4f8e0ad895cb004e5
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/OculusTouchForQuest2_Left.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d2bb70cbf9db8d4da26e15b26e74248
+    m_Address: Packages/com.unity.render-pipelines.universal/Shaders/SimpleLit.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8eaad463cde19594bb26c86a5b655e80
+    m_Address: Assets/StoreAssets/pete/source/Ymca Dance.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92dd1ff21e711dc4b8b57eb39ab807ac
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/Animation/OculusTouchQuestAndRiftSLeftAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9346ee7dbf987684b86a8c5cb929a82c
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Shaders/Locomotion/TunnelingEffect.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9397418d1d7b12543bf27fb61b93bbea
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Textures/prototype_512x512_white.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 956712df8a9a8ac49ae3a874cb3b9fe9
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Materials/ElectricDrill.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9889b45bb24173a4d93c7f6b5a496800
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/Animation/OculusTouchRiftRightAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ac639554b8a09943aa991b71ca0eb12
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/Locomotion/LocomotionLocation.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b9df4f150839de48af887d742aabf53
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Prefabs/HandGrab/OpenXRGhostProvider.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c7768117ae1e8d4bb8e916715fbe145
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/ElectricDrill_ALB.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d4edac8b27eead43ae4839ff9b23791
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Textures/RainbowGradient.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f1871411a4175a49a72069635000987
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPro/controller_r_lo_BaseColor.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4f76ee9a4bceba4385d001e7ee27427
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/DefaultSettings/Locomotion/ExitMicroGesture.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a53d1d4e8207acf45b310f189c342b70
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/OculusTouchForQuestAndRiftS/OculusQuestTouchControllerTexture.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a577701db3e23d8489feb76cd34e2336
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Prefabs/HandGrab/OpenXRGhost-HandRight.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad2069ba7fe0238489d3531897cea8cf
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuest2/Materials/OculusTouchForQuest2_MAT.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: adee424ac9576984da6cd4c044c80118
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Animation/MetaQuestTouchProLeftAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afc6d50b7ff3f85408cd2ddd280e8afa
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag01_Dirt_001.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1f40c50ae24356469c6c6d4bfb2a2d6
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/OculusTouchForQuest2/OculusTouchForQuest2_AlbedoRoughness.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b58fdf466c162d447913b955fc10ad96
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProLeft_Material.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b71fa5d32793cef4995edb02836d1a9f
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/Rebar_NRM.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b895d3431e75dc345a72e171f82bfbea
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Shaders/OculusHand.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbb35201095f6bf499fe2cd30ef3b6c7
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Materials/MetaQuestTouchPlusRight_Material.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf59b10353515d4479c50bf628679733
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/TeleportReticleMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c09bfea41b1a7fe49a061c2165142999
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Materials/Tarp.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c121aedf1c85aed44b19ac9d8ca01c9c
+    m_Address: Assets/_AppCore/Materials/Placeholder Materials/puddle__temp.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2ace68b1ed79454a8d2febfb98c4a2b
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/TransparentStandard.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3798d66af7bbe54bbfe22a3b302300b
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/right_touch_controller_model_skel.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3ba18e9fa5e9104098cbdbb3e23a5b4
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForRift/left_touch_controller_model_skel.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6205320beaf25644968a9120395a1ad
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Shaders/Locomotion/Hotspot.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6de3ce9f4f728c419791ae9fcea2de8
+    m_Address: Assets/Samples/XR Interaction Toolkit/3.6.0/Hands Interaction Demo/DemoAssets/Textures/Round
+      Radius 10.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c933168a9a0f1e04bb793786b96e2f4b
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/MetaQuestTouchPro_Right.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb20f3f3789da2f47a34c2d1c9e04fee
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Models/Construction
+      Props/SM_Dumpster.FBX
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd31c09cdb90c1a4ab31f61b5e3533c1
+    m_Address: Assets/StoreAssets/pete/textures/Ch17_1001_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce67415a9a94bca45a6db7ec544cbd1b
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPlus/MetaQuestTouchPlus_Normals.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1a5903867c8f0a4a8a94c3fe36dad11
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Materials/URP/Prototype_512x512_Orange.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d23e578950e858048884ee12b513bc9e
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag02_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3735878005c4af448c2abff3edc88c0
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Audio/Content/Interaction_Locomotion_Teleport.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4a9567b63f402344be887b1a296bcc6
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Sample/Objects/Props/Materials/DefaultMaterial.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d641a50c4fe4ee3489a64cf52b76ae79
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/OculusHand.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9ad590bd590c2d47b7034bbfc26813b
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPro/controller_l_lo_BaseColor.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dbfdde17a69a34647b961ab3fa09aad1
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Textures/BrickPaletteStack_01_ALB.tga
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc3e760723cfdb443b717d6ca5a3fdbc
+    m_Address: Assets/_AppCore/UI/Logos/2 w_slogan.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dca3d72ce32048e409eaaf754210cfe8
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/OculusHandPinchArrowBlended.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd29f35641da38647a1eeb1028211f1a
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Textures/prototype_512x512_grey1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd914fee9f9c850418c3e3e8fca5bfb1
+    m_Address: Assets/StoreAssets/pete/textures/Ch17_1002_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddb5783e0966f69469fad1455b3867ff
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag03_Dirt_001.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: deed68a7fd2e9234899298cf80fae7ad
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/MetaQuestTouchPlus_Right.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dfc08c90188302847afb04f628582097
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Materials/URP/Prototype_512x512_Grey1.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dfee80e1d2a38ea45a01698af1c06034
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPro/Materials/MetaQuestProRight_Material.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0c493fb22c458946bd44e502efbecd7
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/LocomotionIndicatorMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e19b5bb6cb8e91e43b1b5d81a069296f
+    m_Address: Assets/Samples/XR Interaction Toolkit/3.6.0/Starter Assets/Shaders/Unlit_Fresnel.shadergraph
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3265ab4bf004d28a9537516768c1c75
+    m_Address: Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e45f8f823c093d941855bb23b53b9414
+    m_Address: Assets/Samples/XR Interaction Toolkit/3.6.0/Starter Assets/DemoAssets/Sprites/Circle_60x60_Horizontal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4c0100430464cb47a42b2b9f5f74720
+    m_Address: Assets/StoreAssets/pete/source/Canvas.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6e9a19c3678ded42a3bc431ebef7dbd
+    m_Address: Packages/com.unity.render-pipelines.universal/Shaders/Utils/FallbackError.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e878dcbefebb86f478a53130d09dd0ac
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/OculusTouchForQuestAndRiftS/Materials/OculusTouchForQuestAndRiftS_Material.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed0c2c8a99e92e14ba740ac8aa428288
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Textures/prototype_512x512_grey4.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed965723b6756dc4faaa410790e98e31
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/ProceduralArcMaterial.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee12d2bc9f5c8554d97d5beb9dc4b275
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Textures/prototype_512x512_yellow.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee2f8710fdd871e4f8e32b156d389eea
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag02_Dirt_001.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef1b9ef41583f9d408543160ab81a726
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Animations/Locomotion/TeleportHotspot.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f01cc430184010042b6bdb5a04848489
+    m_Address: Assets/_AppCore/Materials/Toolbelt/Bag02_Dirt_Diffuse.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0d16396e840d534aa085e8f2c700786
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/Unlit Material.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2e8677bac33bbf4eb43f0f1289803a7
+    m_Address: Packages/com.meta.xr.sdk.core/Shaders/MetaLit.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2f73129ee283464ab31cba8510882f0
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Shaders/OculusRayVisual.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5ccd52dc494e054fbe7d7161dcabe25
+    m_Address: Assets/Samples/XR Interaction Toolkit/3.6.0/Starter Assets/Materials/FresnelHighlight.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f76ac96be52ce764aa832df99e34d87a
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Materials/DistanceReticle.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8de671501becdb46a5d8531eb1e1b50
+    m_Address: Assets/StoreAssets/Realistic Industrial Props Pack/Materials/BrickPaletteStack.mat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: faff192ad5862624d8a3be26ae4d15d6
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Shaders/Locomotion/TransparentVertexTexture.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc0fd19b38dfb6a4ba0336bf7b518c8e
+    m_Address: Packages/com.meta.xr.sdk.interaction/Runtime/Meshes/Locomotion/LocomotionPointer.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc948f57db734e74094dc532bdbbc3e8
+    m_Address: Packages/com.meta.xr.sdk.core/Meshes/MetaQuestTouchPlus/Animation/MetaQuestTouchPlusRightAnimation.controller
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe393ace9b354375a9cb14cdbbc28be4
+    m_Address: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe3e0a556829be24bb87c912d79e872d
+    m_Address: Assets/Thirdparty/Ciathyza/Gridbox Prototype Materials/Textures/prototype_512x512_orange.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe6dffbda2f52bb4998faa03fee04336
+    m_Address: Packages/com.meta.xr.sdk.core/Textures/MetaQuestTouchPro/controller_r_lo_Normal.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 431939f064b74df47b196855605b862b, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d1c56253691865a4f9fb229496a1b9b3, type: 2}
+    - {fileID: 11400000, guid: ef8a3e5c9b70a464499e990b666f030c, type: 2}

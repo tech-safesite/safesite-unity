@@ -16,12 +16,12 @@ MonoBehaviour:
   m_GUID: ab2db96f1cda27a4b8f63f833c26b12b
   m_SerializeEntries:
   - m_GUID: 1a115d4e223c9654180057e75b8281ef
-    m_Address: scenario/main
+    m_Address: scenario_hazard_identification_scene
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c6ee8da998bf8d143b5f80b51c902460
-    m_Address: Assets/_Scenarios/HazardIdendification
+    m_Address: scenario_hazard_identification
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

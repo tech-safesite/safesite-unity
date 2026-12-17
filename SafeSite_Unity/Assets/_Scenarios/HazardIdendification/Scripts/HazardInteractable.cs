@@ -29,6 +29,9 @@ namespace SafeSite.Scenarios.IdentifyingHazards
         [Header("Results Information")]
         [SerializeField] private string hazardName;
         [SerializeField] private Sprite hazardImage;
+        [SerializeField] private string resultsVoiceoverID;
+
+        private bool interactionEnabled = true;
 
         private bool isHovered;
         [SerializeField] private bool isFlagged;
@@ -38,6 +41,8 @@ namespace SafeSite.Scenarios.IdentifyingHazards
         public bool IsPracticeObject => isPracticeObject;
         public string HazardName => hazardName;
         public Sprite HazardImage => hazardImage;
+
+        public string ResultVoiceoverId => resultsVoiceoverID;
 
         private void Start()
         {
@@ -56,6 +61,9 @@ namespace SafeSite.Scenarios.IdentifyingHazards
 
         public void HoverEnter()
         {
+            if (!interactionEnabled)
+                return;
+
             if (!IsWithinSelectionRange())
                 return;
 
@@ -73,6 +81,9 @@ namespace SafeSite.Scenarios.IdentifyingHazards
 
         public void SelectHazard()
         {
+            if (!interactionEnabled)
+                return;
+
             if (!IsWithinSelectionRange())
                 return;
 
@@ -114,5 +125,18 @@ namespace SafeSite.Scenarios.IdentifyingHazards
 
             targetRenderer.sharedMaterial = material;
         }
+
+        public void SetInteractionEnabled(bool enabled)
+        {
+            interactionEnabled = enabled;
+
+            if (!enabled)
+            {
+                isHovered = false;
+                UpdateVisuals();
+            }
+        }
     }
+
+
 }

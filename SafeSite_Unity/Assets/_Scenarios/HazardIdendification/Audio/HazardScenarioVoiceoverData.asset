@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcf8e008252790b43ac0d8bd77edaab3, type: 3}
+  m_Name: HazardScenarioVoiceoverData
+  m_EditorClassIdentifier: 
+  voiceOverEntries:
+  - id: hazard_intro
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 7ef050447c4cbe740b17f271f3652deb, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 325ba03d35bb27f459d177d0989d5e23, type: 3}
+  - id: hazard_how_to_flag
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 0cd3d820defddfc4ca01c6d7b2c62408, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 689020c7f9ad245438065dd9195c961e, type: 3}
+  - id: hazard_lets_try_it
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 659d53adb2fb4d14d8ec44b843e123f3, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 0c7d2c44205da884dbe88ee6f723eb79, type: 3}
+  - id: hazard_how_to_unflag
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 628397298242c7946bb9fb705d1b86cd, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 735f099a369c63a47a2d8c7a900216ed, type: 3}
+  - id: hazard_look_all_around_you
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 711729332f1ab464f97172238012ecb2, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 94186e019de45064ca7c5a08da417b01, type: 3}
+  - id: hazard_teleport_point
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 85541cad67a792d4c82087f2c7f14145, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: baf143a0f54831c4db74c87d132d209e, type: 3}
+  - id: hazard_move_next_circle
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 5e93069f21fe0d74b896f9e732e70698, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: ea2da2ab4ff8d6946bbb15eff9e7249f, type: 3}
+  - id: hazard_end_of_walkway
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: e88c1d9350e586941855f6e2d37f9881, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: ab927a8dfdcdd0248a528d46c0cf73fe, type: 3}
+  - id: hazard_let_see_how_you_got_on
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: cbb7ea1a97f687940ad0f85e7cda9a19, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 6d20066fece226f4799db42fe71d4545, type: 3}
+  - id: hazard_guardrail
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: e1c8d96967302644aa4e565f7738d7a3, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 445b975fc7db5f74ab05eaef34df4d81, type: 3}
+  - id: hazard_cable_hazard
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 568901f016c42be448395b521962fc5d, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 49eac08d84a35f240b62aa47ff3caeaf, type: 3}
+  - id: hazard_ladder_hazard
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 57b105710c7de8845a3e751b9136182c, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 7a404f18ed9b59c4f9f24dfdeadca924, type: 3}
+  - id: hazard_trench_hazard
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 45861448941e16a4983e5c53cabd4a81, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 78f5b166ff355fd49ac7b9c094d1e0f5, type: 3}
+  - id: hazard_stack_hazard
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 71afb0b87db2e3944b01501191e2952c, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: c17514d190c17f74487bf44be3e0494e, type: 3}
+  - id: hazard_phone_blindspot
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 84f4073e2c054dc4ca5833c1af692bda, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: e12ba72c26dbd5541b76550eb74ffc68, type: 3}
+  - id: hazard_split_second_to_go_wrong
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 386367c4e0f3bdd42a1f08e7a73c7b69, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 42b3bba508f78ba4ba8bb7060754b71c, type: 3}
+  - id: hazard_go_again_or_finish
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 43a248083db9da043a8727232659d405, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: aa2e6bf85eef32446a02304b060edcf8, type: 3}
