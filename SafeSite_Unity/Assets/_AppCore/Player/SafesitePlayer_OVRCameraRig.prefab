@@ -3838,8 +3838,20 @@ PrefabInstance:
       value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 392305311065225469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _acceptColor.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 392305311065225469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _acceptColor.g
+      value: 0.8099696
+      objectReference: {fileID: 0}
+    - target: {fileID: 392305311065225469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _acceptColor.r
+      value: 0.34905648
+      objectReference: {fileID: 0}
+    - target: {fileID: 392305311065225469, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _rejectColor.a
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 435407831072319256, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _leftEyeAnchor
@@ -3983,6 +3995,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6997406102818799850, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _noDestinationTint.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177401490826554820, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _gradient.key0.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177401490826554820, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _gradient.key0.g
+      value: 0.78179365
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177401490826554820, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _gradient.key0.r
+      value: 0.05345905
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177401490826554820, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: _gradient.m_ColorSpace
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
