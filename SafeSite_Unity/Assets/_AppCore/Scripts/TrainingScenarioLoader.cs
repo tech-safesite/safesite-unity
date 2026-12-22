@@ -1,4 +1,5 @@
 using Modules.ScenarioLauncher.External;
+using Mono.Cecil;
 using SafeSite.Core.UI;
 using System;
 using System.Collections;
@@ -19,6 +20,17 @@ namespace SafeSite.Core.Scenarios
     /// </summary>
     public class TrainingScenarioLoader : MonoBehaviour, IScenarioHost
     {
+
+
+        public enum ScenarioLoadingMode
+        {
+            Additive,
+            Single
+        }
+
+        [SerializeField]
+        private ScenarioLoadingMode loadingMode = ScenarioLoadingMode.Single;
+
         public Transform playerRig;
 
         public static TrainingScenarioLoader Instance { get; private set; }
@@ -60,7 +72,17 @@ namespace SafeSite.Core.Scenarios
         {
             if (busy)
                 return;
-            StartCoroutine(LoadScenarioRoutine(sceneAddress));
+
+            switch (loadingMode)
+            {
+                case ScenarioLoadingMode.Additive:
+                    StartCoroutine(LoadScenarioRoutine(sceneAddress));
+                    break;
+
+                case ScenarioLoadingMode.Single:
+                    LoadScenarioSingle(sceneAddress);
+                    break;
+            }
         }
 
         public IEnumerator LoadScenarioRoutine(string sceneAddress)
@@ -212,7 +234,12 @@ namespace SafeSite.Core.Scenarios
         private static void ReloadBootstrap()
         {
             loadedSingle = false;
-            Addressables.LoadSceneAsync("Bootstrap", LoadSceneMode.Single);
+
+            Time.timeScale = 1f; // if user returns during slow motion sequence
+
+            // Addressables.LoadSceneAsync("Bootstrap", LoadSceneMode.Single);
+            SceneManager.LoadSceneAsync(0, LoadSceneMode.Single);
+
         }
 
         public void BackToMenu()

@@ -450,5 +450,12 @@ namespace SafeSite.Scenarios.FallingObjects
         {
             endNodeReached = true;
         }
+
+        [ContextMenu("Test - Return to Main Menu")]
+        public void BackToMenu()
+        {
+            TrainingScenarioLoader.Instance.UnloadScenario();
+        }
+
     }
 }

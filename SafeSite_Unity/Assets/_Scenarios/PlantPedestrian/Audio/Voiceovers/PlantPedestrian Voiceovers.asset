@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcf8e008252790b43ac0d8bd77edaab3, type: 3}
+  m_Name: PlantPedestrian Voiceovers
+  m_EditorClassIdentifier: 
+  voiceOverEntries:
+  - id: plant_intro
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 049411cd3980f3e4985aded498483993, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: c8a908bc750441c42aa3b000f5ebc906, type: 3}
+  - id: plant_teleport_blue_circle
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 06f27e9e595f589499415d97b214d866, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 57f93b846c16bc14eb599c84175eb04a, type: 3}
+  - id: plant_we_dont_have_all_day
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 73f698753fed2314e9aa2466fc52ba3c, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 90d3732607185a243a5734d9ab7df143, type: 3}
+  - id: plant_can_you_see_it
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 50abab077dba6fc42836b36c8764e73a, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: b5ada749a701c314e8c9f44f5790738d, type: 3}
+  - id: plant_drill_you_be_on_blocks
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: b4d78401265a8464c94da64c15e94dc5, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 1c79372be2558cb4380d0d70705051ff, type: 3}
+  - id: plant_place_it_in_toolbelt
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 7568996949d2dde4bab73061d5970b8c, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: f984f05922991e5429a6d54f11b818e2, type: 3}
+  - id: plant_turn_around_back
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 0ff0f35545260f74bacddf2389f6ec4f, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 723094107a5c6b5419a780af53a1d8e9, type: 3}
+  - id: plant_watch_out_for_machine
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: f6f9652f147c5cc4eaba22d192b6f4aa, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 9a075da7cc4466a49a50984a088cb577, type: 3}
+  - id: plant_accident_aftermath
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: a25c7ec11f91e304ca30092a3f48dc3d, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: ce1b2687b27780644b3ab4a5b5039a3f, type: 3}
+  - id: plant_right_way
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 07959b4a535978741b4b4c198063aa43, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: dcfe22b475daec14f9015c0d4df61fbb, type: 3}
+  - id: plant_see_those_colours
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: d5b6805b3ef9bdc45b9245ca6da05d7e, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: c084a54dc0381924cb2bc446d3e578e0, type: 3}
+  - id: plant_exclusion_zone
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 81e93dbac995c524290fe8769bd5ff4d, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: bbeabac79574ecb4da7f67b8104de84e, type: 3}
+  - id: plant_get_attention
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: d57eebfdfeb7d114cbfd729abed27f43, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 85e1a7a9c3cb8d7499f18708d1011c9b, type: 3}
+  - id: plant_operator_see_you
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 586a55309064ede47b38f40c08b22efe, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 7cb0049d561028f4e81921532ef8c982, type: 3}
+  - id: plant_clear_thumbs_up
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 070fca70b6a4baa4597e964f5220a906, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 09f00ff12be4cce4495d45678bcbbf4b, type: 3}
+  - id: plant_safe_to_cross
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: b189a60494f40df4fade672797f1040a, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 5f34ba5d509194743805d164cf3c50c5, type: 3}
+  - id: plant_thats_how_its_done
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: a114e35c290c06543b50ba7f6ea75969, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: 34c2d33d132b4f64291175546e2ae164, type: 3}
+  - id: plant_remember_this
+    englishSubtitles: 
+    englishAudio: {fileID: 8300000, guid: 193a2fe92f21b8042a9789344f9cb01b, type: 3}
+    romanianSubtitles: 
+    romanianAudio: {fileID: 8300000, guid: a4f33251e7ce1304193289f7f56b50e0, type: 3}

@@ -1,6 +1,7 @@
 using Oculus.Interaction;
 using Oculus.Interaction.Locomotion;
 using SafeSite.Core.Audio;
+using SafeSite.Core.Scenarios;
 using SafeSite.Core.UI;
 using SafeSite.Core.Voiceover;
 using System.Collections;
@@ -391,6 +392,12 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
        // yield return VoiceoverHandler.Instance.PlayAndWait("ladder_until_it_does");
 
         // Return to Main menu 
+    }
+
+    [ContextMenu("Test - Return to Main Menu")]
+    public void BackToMenu()
+    {
+        TrainingScenarioLoader.Instance.UnloadScenario();
     }
 
     private void SwapToScriptedLadder() // less confusing to just use seperate named GOs?
