@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 68f42ee877071f2408c44dbd63fc9603
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Prefab Tuning/Engine_Body_B.prefab
+  uploadId: 460098

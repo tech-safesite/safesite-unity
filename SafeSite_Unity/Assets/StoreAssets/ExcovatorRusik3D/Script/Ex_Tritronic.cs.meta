@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e3e264bb41454194c8cff967b299e1c5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Script/Ex_Tritronic.cs
+  uploadId: 460098

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 88cbe1064167a544c87c898f152a4408
+timeCreated: 1546251001
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Demo/Scene/Demo Scene Loader.unity
+  uploadId: 460098

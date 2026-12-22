@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 899c8185d8efa7a4ebab2c6bb81771ec
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Prefab/Ex_Rink.prefab
+  uploadId: 460098

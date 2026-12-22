@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 38e16d413d34d624ebb262d511fcfa8d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Script/Ex_CargoPiles.cs
+  uploadId: 460098

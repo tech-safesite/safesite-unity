@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1649c56d6f116804bb6ce12313c443a1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Prefab/Excavator Canvas.prefab
+  uploadId: 460098

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 97333cc06d1ea6b4aac163af4fd41b2f
+timeCreated: 1539809833
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Demo/Scene/Materials/Scene_B_diffuse.mat
+  uploadId: 460098

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d1ea1d0a9778bcb41a6f4a8bd9699b76
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Prefab/Dump.prefab
+  uploadId: 460098

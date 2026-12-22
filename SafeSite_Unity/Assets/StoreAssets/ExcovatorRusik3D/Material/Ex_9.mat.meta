@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1ca3ef25ad07f154eb699f24e330aca4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Material/Ex_9.mat
+  uploadId: 460098

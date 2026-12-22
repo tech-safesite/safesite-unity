@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6b84bd4a4f0999e46ab8fe05ac38b5c6
+timeCreated: 1539809831
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Demo/Scene/Materials/MeshCollider_Port.mat
+  uploadId: 460098

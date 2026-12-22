@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c3a016a6fdc683445bd8e8cfe883d13f
+timeCreated: 1538930455
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Demo/Scene/Prefab/Scene_2.prefab
+  uploadId: 460098

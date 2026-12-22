@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: da7c92dd0c2ede64eb48e4cd4feb58b5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 200204
+  packageName: Excavator Simulator v1
+  packageVersion: 1.0
+  assetPath: Assets/ExcovatorRusik3D/Script/Ex_Camera.cs
+  uploadId: 460098
