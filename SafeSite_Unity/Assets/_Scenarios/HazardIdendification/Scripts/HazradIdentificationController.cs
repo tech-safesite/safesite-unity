@@ -3,6 +3,7 @@ using UnityEngine;
 using SafeSite.Core.UI;
 using System.Collections;
 using SafeSite.Core.Audio;
+using UnityEngine.SceneManagement;
 
 namespace SafeSite.Scenarios.IdentifyingHazards
 {
@@ -346,6 +347,11 @@ namespace SafeSite.Scenarios.IdentifyingHazards
             SetState(ScenarioState.Restarting);
         }
 
+        public void ReturnToMenu()
+        {
+            SceneManager.LoadSceneAsync(0, LoadSceneMode.Single); // temp until bootstrap persisant again
+        }
+
         private IEnumerator RestartSequence()
         {
             ScreenFadeController.Instance.FadeToBlack(.5f);
@@ -389,6 +395,7 @@ namespace SafeSite.Scenarios.IdentifyingHazards
         {
             SetAllInteractions(true);
         }
+
     }
 
 

@@ -7,6 +7,7 @@ using SafeSite.Core.Voiceover;
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UIElements;
 
 public class WorkingAtHeightScenarioController : MonoBehaviour
@@ -389,15 +390,17 @@ public class WorkingAtHeightScenarioController : MonoBehaviour
         yield return VoiceoverHandler.Instance.PlayAndWait("ladder_safety_message");
         yield return new WaitForSeconds(.5f);
 
-       // yield return VoiceoverHandler.Instance.PlayAndWait("ladder_until_it_does");
+        // yield return VoiceoverHandler.Instance.PlayAndWait("ladder_until_it_does");
 
-        // Return to Main menu 
+        BackToMenu();
     }
 
     [ContextMenu("Test - Return to Main Menu")]
     public void BackToMenu()
     {
-        TrainingScenarioLoader.Instance.UnloadScenario();
+        // temp until bootstrap persisant 
+        SceneManager.LoadSceneAsync(0, LoadSceneMode.Single);
+        // TrainingScenarioLoader.Instance.UnloadScenario();
     }
 
     private void SwapToScriptedLadder() // less confusing to just use seperate named GOs?

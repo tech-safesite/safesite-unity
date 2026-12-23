@@ -14,6 +14,7 @@ using SafeSite.Core.Scenarios;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 using Modules.SessionAnalyticsService.External;
 using Oculus.Interaction;
+using UnityEngine.SceneManagement;
 
 namespace SafeSite.Scenarios.FallingObjects
 {
@@ -349,9 +350,7 @@ namespace SafeSite.Scenarios.FallingObjects
         private void StartCorrectWaySafeToCross()
         {
             // Set State Defaults to be safe?
-
             StartCoroutine(StartCorrectWaySafeToCrossRoutine());
-
         }
 
         IEnumerator StartCorrectWaySafeToCrossRoutine()
@@ -386,7 +385,10 @@ namespace SafeSite.Scenarios.FallingObjects
         {
             // Reached the end: the dashboard counts this session as completed.
             SessionAnalyticsServiceLocator.FindInScene()?.MarkCompleted();
-            TrainingScenarioLoader.Instance.UnloadScenario();
+
+            SceneManager.LoadSceneAsync(0, LoadSceneMode.Single); // Temp until bootstrap fixed
+
+           // TrainingScenarioLoader.Instance.UnloadScenario();
         }
 
         private void SetInteractionMode(InteractionStateManager.InteractionMode mode)
