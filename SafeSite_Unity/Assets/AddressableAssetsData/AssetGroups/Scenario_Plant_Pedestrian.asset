@@ -14,12 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_GroupName: Scenario_Plant_Pedestrian
   m_GUID: 92efd3151e9c5f44eac4d4fd2863c3e7
-  m_SerializeEntries:
-  - m_GUID: 8780d45196e14a54091eb1bc1f01c30c
-    m_Address: scenario_plant_pedestrian_scene
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
+  m_SerializeEntries: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 431939f064b74df47b196855605b862b, type: 2}
   m_SchemaSet:

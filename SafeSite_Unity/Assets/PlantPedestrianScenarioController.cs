@@ -2,8 +2,10 @@ using System.Collections;
 using UnityEngine;
 using SafeSite.Core.UI;
 using SafeSite.Core.Audio;
+using SafeSite.Core.XR;
 using SafeSite.Core.Voiceover;
 using Oculus.Interaction;
+using SafeSite.Core.Machinery;
 
 namespace SafeSite.Scenarios.PlantPedestrian
 {
@@ -17,6 +19,17 @@ namespace SafeSite.Scenarios.PlantPedestrian
         [SerializeField] private GameObject firstTeleportNode;
         [SerializeField] private GameObject drillTeleportNode;
         [SerializeField] private GameObject accidentTeleportNode;
+
+        [Header("Excavator")]
+        [SerializeField] private ExcavatorController excavator;
+        [SerializeField] private ExcavatorMovement excavatorMovement;
+        [SerializeField] private Animator excavatorAnimator;
+        [SerializeField] private float slowMotionScale = .35f;
+
+        [Header("Transforms")]
+        [SerializeField] Transform accidentPOVTransform;
+        [SerializeField] Transform correctWayStartTransform;
+
 
         [Header("Drill")]
         [SerializeField] private PointableUnityEventWrapper drillSocketWrapper;
@@ -41,14 +54,23 @@ namespace SafeSite.Scenarios.PlantPedestrian
             Complete
         }
 
+        [Header("Audio / SFX")]
+        [SerializeField] GameObject OnImpactSFXGroup;
+        [SerializeField] GameObject AftermathSFXGroup;
+        [SerializeField] private AudioLowPassFilter ambienceAccidentFilter;
+
         [Header("Current State")]
         [SerializeField] private ScenarioState currentState;
+
         private bool drillCollected;
+        private bool strikeImpact;
+        private bool strikeComplete;
         private void Start()
         {
             firstTeleportNode.SetActive(false);
             drillTeleportNode.SetActive(false);
             accidentTeleportNode.SetActive(false);
+            OnImpactSFXGroup.SetActive(false);
 
             VoiceoverHandler.Instance.SetVoiceOverData(voiceoverData);
 
@@ -57,12 +79,16 @@ namespace SafeSite.Scenarios.PlantPedestrian
 
         private void OnEnable()
         {
-         //   drillSocketWrapper.WhenSelect.AddListener(DrillStored);
+            //   drillSocketWrapper.WhenSelect.AddListener(DrillStored);
+            excavator.onStrikeImpact += OnStrikeImpact;
+            excavator.onStrikeComplete += OnStrikeComplete;
         }
 
         private void OnDisable()
         {
-           // drillSocketWrapper.WhenSelect.RemoveListener(DrillStored);
+            // drillSocketWrapper.WhenSelect.RemoveListener(DrillStored);
+            excavator.onStrikeImpact -= OnStrikeImpact;
+            excavator.onStrikeComplete -= OnStrikeComplete;
         }
 
         private void SetState(ScenarioState newState)
@@ -94,10 +120,11 @@ namespace SafeSite.Scenarios.PlantPedestrian
                     Debug.Log("EXCAVATOR ACCIDENT TRIGGERED");
                     break;
 
-                case ScenarioState.WrongWay_PostAccident:
+                case ScenarioState.WrongWay_PostAccident: // Needed?
                     break;
 
                 case ScenarioState.CorrectWay_Reset:
+                    StartCoroutine(CorrectWayResetRoutine());
                     break;
 
                 case ScenarioState.CorrectWay_ExclusionZone:
@@ -118,7 +145,11 @@ namespace SafeSite.Scenarios.PlantPedestrian
         }
         private IEnumerator IntroRoutine()
         {
+            excavatorMovement.ResetExcavator();
+
             ScreenFadeController.Instance.FadeOutOfBlack(2f);
+
+            StartCoroutine(excavatorMovement.Drive());
 
             yield return VoiceoverHandler.Instance.PlayAndWait("plant_intro");
 
@@ -156,17 +187,115 @@ namespace SafeSite.Scenarios.PlantPedestrian
 
         private IEnumerator AccidentRoutine()
         {
+            strikeImpact = false;
+            strikeComplete = false;
+
+            excavator.TriggerStrike();
+
             yield return VoiceoverHandler.Instance.PlayAndWait("plant_watch_out_for_machine");
 
             Debug.Log("EXCAVATOR IMPACT");
 
-            // Excavator impact animation goes here later.
+            yield return new WaitUntil(() => strikeImpact);
 
-            ScreenFadeController.Instance.FadeToBlack(0.5f);
+            ScreenFadeController.Instance.FadeToBlack(0.2f);
+
+            yield return new WaitUntil(() => strikeComplete);
+
+            // Reposition player while screen is black.
+            SafesitePlayerPositioner.Instance.MoveToEyePose(accidentPOVTransform);
+
+            AftermathSFXGroup.SetActive(true);
+
+
+            yield return BlinkRoutine();
+
+         //   yield return new WaitForSeconds(1f);
+
+           // yield return VoiceoverHandler.Instance.PlayAndWait("plant_accident_aftermath");
+
+
+            Debug.Log("Accident Sequence Complete");
+
+            SetState(ScenarioState.CorrectWay_Reset);
+        }
+
+        private IEnumerator BlinkRoutine()
+        {
+            var fade = ScreenFadeController.Instance;
+
+            AftermathSFXGroup.SetActive(true);
+
+            // Initially unconscious
+            yield return new WaitForSeconds(2f);
+
+            // First glimpse
+            fade.FadeOutOfBlack(0.5f);
+            yield return new WaitForSeconds(0.6f);
+
+            fade.FadeToBlack(0.25f);
+            yield return new WaitForSeconds(0.7f);
+
+            // Second glimpse
+            fade.FadeOutOfBlack(0.5f);
+            yield return new WaitForSeconds(1.2f);
+
+            fade.FadeToBlack(0.2f);
+            yield return new WaitForSeconds(0.4f);
+
+            // Regaining consciousness
+            fade.FadeOutOfBlack(0.8f);
+            yield return new WaitForSeconds(3f);
+
+            // Lose consciousness again
+            fade.FadeToBlack(1.5f);
+            yield return new WaitForSeconds(1.6f);
+        }
+
+        private IEnumerator CorrectWayResetRoutine()
+        {
+            AftermathSFXGroup.SetActive(false);
+            ambienceAccidentFilter.enabled = false;
+            OnImpactSFXGroup.SetActive(false);
 
             yield return new WaitForSeconds(1f);
 
+            SafesitePlayerPositioner.Instance.MoveToStandingPosition(correctWayStartTransform);
+
+            ScreenFadeController.Instance.FadeOutOfBlack(1f);
+
             yield return VoiceoverHandler.Instance.PlayAndWait("plant_accident_aftermath");
+        }
+
+        private void OnStrikeImpact()
+        {
+            strikeImpact = true;
+            OnImpactSFXGroup.SetActive(true);
+            ambienceAccidentFilter.enabled = true;
+            excavator.SetAnimationSpeed(1f);
+        }
+
+        private void OnStrikeComplete()
+        {
+            strikeComplete = true;
+
+        }
+
+        public void SetAnimationSpeed(float speed) // Try Timescale first 
+        {
+            excavatorAnimator.speed = speed;
+        }
+
+        public void StartStrikeSlowMotion()
+        {
+            // SetAnimationSpeed(0.35f);
+            Debug.Log("Start Strike Slow Motion Called");
+            Time.timeScale = slowMotionScale;
+
+        }
+        public void EndStrikeSlowMotion()
+        {
+            Time.timeScale = 1f;
         }
 
         public void FirstTeleportReached()

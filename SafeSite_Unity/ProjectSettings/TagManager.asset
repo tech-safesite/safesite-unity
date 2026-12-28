@@ -35,6 +35,7 @@ TagManager:
   - SamplesInfoPanel
   - HammerHead
   - Hammer
+  - Ex_Connections
   layers:
   - Default
   - TransparentFX
