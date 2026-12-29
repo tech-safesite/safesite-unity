@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 8bb30977cbd7fe848aba9575c7cb2ac3
   m_currentHash:
     serializedVersion: 2
-    Hash: 59406f412e285b332b651e78e9549bab
+    Hash: 00000000000000000000000000000000
   m_DisableWriteTypeTree: 0
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 1
@@ -53,10 +53,10 @@ MonoBehaviour:
   m_CheckForContentUpdateRestrictionsOption: 0
   m_MonoScriptBundleCustomNaming: 
   m_RemoteCatalogBuildPath:
-    m_Id: 6034e49934e91b54d9fbe7093122eb48
+    m_Id: 5af220faeae01604dacbf7655901a4ea
   m_RemoteCatalogLoadPath:
-    m_Id: 856b0868265b0af49b7e3a89717bbc9d
-  m_ContentStateBuildPathProfileVariableName: 
+    m_Id: 48b75d95ba99608449de8e7bc83f7c46
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
   m_CustomContentStateBuildPath: 
   m_ContentStateBuildPath: 
   m_BuildAddressablesWithPlayerBuild: 0
