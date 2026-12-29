@@ -33,6 +33,7 @@ namespace SafeSite.Core.Machinery
         public Action onDriveComplete;
         public Action onStrikeImpact;
         public Action onStrikeComplete;
+        public Action onDemonstrationComplete;
 
         public ExcavatorState CurrentState => currentState;
         public AudioClip ImpactClip => impactClip;
@@ -78,6 +79,17 @@ namespace SafeSite.Core.Machinery
             StopHydraulicsAudio();
         }
 
+        [ContextMenu("Test - Demonstrate Reach")]
+        public void DemonstrateReach()
+        {
+            excavatorAnimator.SetTrigger("DemonstrateReach");
+        }
+
+        public void OnAnimDemonstrationComplete()
+        {
+            onDemonstrationComplete?.Invoke();
+        }
+
         public void StartDig()
         {
             if (excavatorAnimator != null)
@@ -104,7 +116,7 @@ namespace SafeSite.Core.Machinery
         #region Operator
 
         [ContextMenu("Test - Operator Notice")]
-        public void OperatorNotice()
+        public void OperatorNotice() // Currently unused
         {
             if (operatorAnimator != null)
                 operatorAnimator.SetTrigger("Notice");

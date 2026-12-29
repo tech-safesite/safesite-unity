@@ -6,6 +6,7 @@ using SafeSite.Core.XR;
 using SafeSite.Core.Voiceover;
 using Oculus.Interaction;
 using SafeSite.Core.Machinery;
+using static UnityEngine.Rendering.DebugUI;
 
 namespace SafeSite.Scenarios.PlantPedestrian
 {
@@ -29,7 +30,17 @@ namespace SafeSite.Scenarios.PlantPedestrian
         [Header("Transforms")]
         [SerializeField] Transform accidentPOVTransform;
         [SerializeField] Transform correctWayStartTransform;
+        [SerializeField] Transform safeAreaTransform;
+        [SerializeField] private Transform compoundTransform;
 
+        [Header("Safety Zones")]
+        [SerializeField] private SafetyZone blindSpotZone;
+        [SerializeField] private SafetyZone exclusionZone;
+        [SerializeField] private SafetyZone safeZone;
+
+        [Header("Hand Gestures")]
+        [SerializeField] private HandGestureHandler raisedHandGesture;
+        [SerializeField] private HandGestureHandler thumbsUpGesture;
 
         [Header("Drill")]
         [SerializeField] private PointableUnityEventWrapper drillSocketWrapper;
@@ -65,6 +76,9 @@ namespace SafeSite.Scenarios.PlantPedestrian
         private bool drillCollected;
         private bool strikeImpact;
         private bool strikeComplete;
+        private bool demonstrationComplete;
+        private bool raisedHandConfirmed;
+        private bool thumbsUpConfirmed;
         private void Start()
         {
             firstTeleportNode.SetActive(false);
@@ -82,6 +96,9 @@ namespace SafeSite.Scenarios.PlantPedestrian
             //   drillSocketWrapper.WhenSelect.AddListener(DrillStored);
             excavator.onStrikeImpact += OnStrikeImpact;
             excavator.onStrikeComplete += OnStrikeComplete;
+            excavator.onDemonstrationComplete += OnDemonstrationComplete;
+            raisedHandGesture.onGestureConfirmed.AddListener(OnRaisedHand);
+            thumbsUpGesture.onGestureConfirmed.AddListener(OnThumbsUp);
         }
 
         private void OnDisable()
@@ -89,6 +106,9 @@ namespace SafeSite.Scenarios.PlantPedestrian
             // drillSocketWrapper.WhenSelect.RemoveListener(DrillStored);
             excavator.onStrikeImpact -= OnStrikeImpact;
             excavator.onStrikeComplete -= OnStrikeComplete;
+            excavator.onDemonstrationComplete -= OnDemonstrationComplete;
+            raisedHandGesture.onGestureConfirmed.RemoveListener(OnRaisedHand);
+            thumbsUpGesture.onGestureConfirmed.RemoveListener(OnThumbsUp);
         }
 
         private void SetState(ScenarioState newState)
@@ -120,23 +140,24 @@ namespace SafeSite.Scenarios.PlantPedestrian
                     Debug.Log("EXCAVATOR ACCIDENT TRIGGERED");
                     break;
 
-                case ScenarioState.WrongWay_PostAccident: // Needed?
-                    break;
-
                 case ScenarioState.CorrectWay_Reset:
                     StartCoroutine(CorrectWayResetRoutine());
                     break;
 
                 case ScenarioState.CorrectWay_ExclusionZone:
+                    StartCoroutine(ExclusionZoneRoutine());
                     break;
 
                 case ScenarioState.CorrectWay_GetDriverAttention:
+                    StartCoroutine(GetDriverAttentionRoutine());
                     break;
 
                 case ScenarioState.CorrectWay_ThumbsUp:
+                    StartCoroutine(ThumbsUpRoutine());
                     break;
 
                 case ScenarioState.CorrectWay_SafeToCross:
+                    StartCoroutine(SafeToCrossRoutine());
                     break;
 
                 case ScenarioState.Complete:
@@ -253,6 +274,8 @@ namespace SafeSite.Scenarios.PlantPedestrian
 
             SafesitePlayerPositioner.Instance.ResetRigRotation() ;
 
+            excavatorMovement.ResetExcavator();
+
             yield return null;
 
             SafesitePlayerPositioner.Instance.MoveToStandingPosition(correctWayStartTransform);
@@ -260,6 +283,98 @@ namespace SafeSite.Scenarios.PlantPedestrian
             ScreenFadeController.Instance.FadeOutOfBlack(1f);
 
             yield return VoiceoverHandler.Instance.PlayAndWait("plant_accident_aftermath");
+
+            StartCoroutine(excavatorMovement.Drive());
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_right_way");
+
+            yield return new WaitUntil(() => excavator.CurrentState == ExcavatorState.Working);
+
+            SetState(ScenarioState.CorrectWay_ExclusionZone);
+        }
+
+        private IEnumerator ExclusionZoneRoutine()
+        {
+            yield return SafesitePlayerPositioner.Instance.TeleportWithFade(safeAreaTransform);
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_see_those_colours");
+
+            yield return blindSpotZone.FadeIn(0.5f);
+
+            yield return new WaitForSeconds(0.5f);
+
+            yield return exclusionZone.FadeIn(0.5f);
+
+            excavator.DemonstrateReach();
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_exclusion_zone");
+
+            yield return new WaitUntil(() => demonstrationComplete);
+
+            yield return safeZone.FadeIn(0.5f);
+
+            SetState(ScenarioState.CorrectWay_GetDriverAttention);
+
+        }
+
+        private IEnumerator GetDriverAttentionRoutine()
+        {
+            raisedHandConfirmed = false;
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_get_attention");
+
+            raisedHandGesture.EnableGesture();
+
+            yield return new WaitUntil(() => raisedHandConfirmed);
+
+            raisedHandGesture.DisableGesture();
+
+            excavator.StopWorking();
+           // excavator.OperatorNotice();
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_operator_see_you");
+
+            yield return new WaitForSeconds(1f);
+
+            SetState(ScenarioState.CorrectWay_ThumbsUp);
+        }
+
+        private IEnumerator ThumbsUpRoutine()
+        {
+            thumbsUpConfirmed = false;
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_clear_thumbs_up");
+
+            thumbsUpGesture.EnableGesture();
+
+            yield return new WaitUntil(() => thumbsUpConfirmed);
+
+            thumbsUpGesture.DisableGesture();
+
+            excavator.OperatorThumbsUp();
+
+            yield return new WaitForSeconds(2f);
+
+            SetState(ScenarioState.CorrectWay_SafeToCross);
+        }
+
+        private IEnumerator SafeToCrossRoutine()
+        {
+            excavator.StartWorking();
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_safe_to_cross");
+
+            yield return SafesitePlayerPositioner.Instance.TeleportWithFade(compoundTransform);
+
+            blindSpotZone.HideZone();
+            exclusionZone.HideZone();
+            safeZone.HideZone();
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_thats_how_its_done");
+
+            yield return VoiceoverHandler.Instance.PlayAndWait("plant_remember_this");
+
+            SetState(ScenarioState.Complete);
         }
 
         private void OnStrikeImpact()
@@ -273,12 +388,26 @@ namespace SafeSite.Scenarios.PlantPedestrian
         private void OnStrikeComplete()
         {
             strikeComplete = true;
+        }
 
+        private void OnDemonstrationComplete()
+        {
+            demonstrationComplete = true;
         }
 
         public void SetAnimationSpeed(float speed) // Try Timescale first 
         {
             excavatorAnimator.speed = speed;
+        }
+
+        private void OnRaisedHand()
+        {
+            raisedHandConfirmed = true;
+        }
+
+        private void OnThumbsUp()
+        {
+            thumbsUpConfirmed = true;
         }
 
         public void StartStrikeSlowMotion()

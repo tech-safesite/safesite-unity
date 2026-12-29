@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using SafeSite.Core.UI;
 namespace SafeSite.Core.XR
 {
     public class SafesitePlayerPositioner : MonoBehaviour
@@ -59,6 +60,21 @@ namespace SafeSite.Core.XR
             playerRig.rotation = rotationOffset * playerRig.rotation;
 
             playerRig.position += target.position - centerEyeAnchor.position;
+        }
+
+        public IEnumerator TeleportWithFade(Transform target, float fadeDuration = 0.5f)
+        {
+            ScreenFadeController.Instance.FadeToBlack(fadeDuration);
+
+            yield return new WaitForSeconds(fadeDuration + 0.1f);
+
+            MoveToStandingPosition(target);
+
+            yield return null;
+
+            ScreenFadeController.Instance.FadeOutOfBlack(fadeDuration);
+
+            yield return new WaitForSeconds(fadeDuration);
         }
 
         public IEnumerator MoveToEyePoseRoutine(Transform target)
