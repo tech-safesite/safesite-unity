@@ -1,5 +1,5 @@
 using UnityEngine;
-
+using System.Collections;
 namespace SafeSite.Core.XR
 {
     public class SafesitePlayerPositioner : MonoBehaviour
@@ -30,41 +30,67 @@ namespace SafeSite.Core.XR
 
         public void MoveToStandingPosition(Transform target)
         {
-            playerRig.rotation = Quaternion.Euler(0f, target.eulerAngles.y, 0f);
+            // Restore upright rig rotation.
+            playerRig.rotation = Quaternion.identity;
 
+            // Match the player's horizontal viewing direction.
             MatchRotation(target);
 
-            Vector3 offset =
-                target.position - centerEyeAnchor.position;
+            // Compensate for physical headset offset.
+            Vector3 offset = target.position - centerEyeAnchor.position;
 
-            offset.y = target.position.y - playerRig.position.y;
+            playerRig.position += new Vector3( offset.x, 0f, offset.z);
 
-            playerRig.position += offset;
+            // Explicitly restore floor height.
+            Vector3 position = playerRig.position;
+            position.y = target.position.y;
+            playerRig.position = position;
+
+            Debug.Log(
+    $"Target Y: {target.position.y} | " +
+    $"Rig Y: {playerRig.position.y} | " +
+    $"Eye Y: {centerEyeAnchor.position.y}");
         }
 
         public void MoveToEyePose(Transform target)
         {
+            Quaternion rotationOffset = target.rotation * Quaternion.Inverse(centerEyeAnchor.rotation);
+
+            playerRig.rotation = rotationOffset * playerRig.rotation;
+
+            playerRig.position += target.position - centerEyeAnchor.position;
+        }
+
+        public IEnumerator MoveToEyePoseRoutine(Transform target)
+        {
             Quaternion rotationOffset =
-                target.rotation *
-                Quaternion.Inverse(centerEyeAnchor.rotation);
+                target.rotation * Quaternion.Inverse(centerEyeAnchor.rotation);
 
             playerRig.rotation =
                 rotationOffset * playerRig.rotation;
 
-            playerRig.position +=
-                target.position - centerEyeAnchor.position;
+            // Allow tracking to update after rotation.
+            yield return null;
+
+            // Position the headset after tracking updates.
+            playerRig.position += target.position - centerEyeAnchor.position;
+
+            Debug.Log($"Target Y: {target.position.y} | " +
+                      $"Eye Y: {centerEyeAnchor.position.y}");
         }
 
         private void MatchRotation(Transform target)
         {
-            float rotationDifference = Mathf.DeltaAngle(
-                centerEyeAnchor.eulerAngles.y,
-                target.eulerAngles.y);
+            float rotationDifference = Mathf.DeltaAngle( centerEyeAnchor.eulerAngles.y, target.eulerAngles.y);
 
-            playerRig.RotateAround(
-                centerEyeAnchor.position,
-                Vector3.up,
-                rotationDifference);
+            playerRig.RotateAround( centerEyeAnchor.position, Vector3.up, rotationDifference);
+        }
+
+        public void ResetRigRotation()
+        {
+            playerRig.rotation = Quaternion.identity;
         }
     }
+
+
 }

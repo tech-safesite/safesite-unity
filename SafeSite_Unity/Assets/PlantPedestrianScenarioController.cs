@@ -198,22 +198,15 @@ namespace SafeSite.Scenarios.PlantPedestrian
 
             yield return new WaitUntil(() => strikeImpact);
 
-            ScreenFadeController.Instance.FadeToBlack(0.2f);
+            ScreenFadeController.Instance.FadeToBlack(0.1f);
 
             yield return new WaitUntil(() => strikeComplete);
 
-            // Reposition player while screen is black.
-            SafesitePlayerPositioner.Instance.MoveToEyePose(accidentPOVTransform);
+            yield return SafesitePlayerPositioner.Instance.MoveToEyePoseRoutine(accidentPOVTransform);
 
             AftermathSFXGroup.SetActive(true);
 
-
             yield return BlinkRoutine();
-
-         //   yield return new WaitForSeconds(1f);
-
-           // yield return VoiceoverHandler.Instance.PlayAndWait("plant_accident_aftermath");
-
 
             Debug.Log("Accident Sequence Complete");
 
@@ -258,7 +251,9 @@ namespace SafeSite.Scenarios.PlantPedestrian
             ambienceAccidentFilter.enabled = false;
             OnImpactSFXGroup.SetActive(false);
 
-            yield return new WaitForSeconds(1f);
+            SafesitePlayerPositioner.Instance.ResetRigRotation() ;
+
+            yield return null;
 
             SafesitePlayerPositioner.Instance.MoveToStandingPosition(correctWayStartTransform);
 
