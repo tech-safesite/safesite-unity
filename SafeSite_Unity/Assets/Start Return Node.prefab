@@ -81,6 +81,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7631828430451746341}
   - component: {fileID: 6124398217600179332}
+  - component: {fileID: -3358806502765827255}
   m_Layer: 0
   m_Name: Start Return Node
   m_TagString: Untagged
@@ -203,6 +204,19 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   m_TeleportAnchorTransform: {fileID: 2623712675966388466}
+--- !u!114 &-3358806502765827255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3335394077646219457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bf192b7e6f79e84ebcf3c78b2fc0d03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  menuPanel: {fileID: 0}
 --- !u!1 &6034311936764835516
 GameObject:
   m_ObjectHideFlags: 0

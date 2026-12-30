@@ -46,7 +46,7 @@ TagManager:
   - Interactable
   - Player
   - SocketInteractable
-  - 
+  - Bounds
   - 
   - 
   - 
