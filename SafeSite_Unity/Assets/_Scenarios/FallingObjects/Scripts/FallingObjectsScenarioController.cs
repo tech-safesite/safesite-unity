@@ -143,13 +143,6 @@ namespace SafeSite.Scenarios.FallingObjects
 
             VoiceoverHandler.Instance.SetVoiceOverData(fallingObjectsVoiceoverData);
             SetCurrentScenarioState(currentState);
-
-            //  drillSocket = FindAnyObjectByType<DropOnlySocketInteractor>();
-            //  drillSocket.selectEntered.AddListener(DrillStore);
-          //  drillSnapPoint = FindFirstObjectByType<SnapInteractable>();
-            // Invoke("StartCorrectWayBackAtStart", 10);
-
-
         }
         private void SetCurrentScenarioState(ScenarioState newScenarioState)
         {
@@ -196,13 +189,13 @@ namespace SafeSite.Scenarios.FallingObjects
         private void StartIntro()
         {
 
-          //  PlayerRig.SetPositionAndRotation(playerStartingPositionTransform.position, playerStartingPositionTransform.rotation); // 
+            //  PlayerRig.SetPositionAndRotation(playerStartingPositionTransform.position, playerStartingPositionTransform.rotation); // 
+            SafesitePlayerPositioner.Instance.MoveToStandingPosition(startingTransformNode.transform);
 
             ScreenFadeController.Instance.FadeOutOfBlack(3); // REMAKE WITH 
 
             VoiceoverHandler.Instance.PlayVoiceOver("intro", IntroFinished);
 
-            SetInteractionMode(InteractionStateManager.InteractionMode.UIAndTeleport);
         }
 
         private IEnumerator StartTeleportToDrill()
@@ -212,24 +205,22 @@ namespace SafeSite.Scenarios.FallingObjects
             VoiceoverHandler.Instance.PlayVoiceOver("first_teleport");
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
             VoiceoverHandler.Instance.PlayVoiceOver("how_to_teleport");
+            ObjectiveDirectionIndicator.Instance.SetObjective(correctWayStartingPosition);
         }
 
         private IEnumerator StartPickUpDrill()
         {
-            SetInteractionMode(InteractionStateManager.InteractionMode.ToolUse);
             VoiceoverHandler.Instance.PlayVoiceOver("grab_drill");
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
-
             VoiceoverHandler.Instance.PlayVoiceOver("grab_drill_explanation");
         }
 
         private void StartReturn()
         {
             VoiceoverHandler.Instance.PlayVoiceOver("return_way");
+            ObjectiveDirectionIndicator.Instance.SetObjective(startingTransformNode.transform);
             middleAccidentNode.SetActive(true);
             craneController.CraneAccidentMovement();
-            SetInteractionMode(InteractionStateManager.InteractionMode.UIAndTeleport);
-
         }
 
         private void StartAccident()
@@ -269,9 +260,9 @@ namespace SafeSite.Scenarios.FallingObjects
         {
             // Any Cleanup / Hide Debris
             fallingLoadHandler.ResetLoad();
-            // Player Move / Fade
-            PlayerRig.SetPositionAndRotation(correctWayStartingPosition.position, correctWayStartingPosition.rotation); // 
-         //   playerXROrigin.MatchOriginUpCameraForward(Vector3.up, correctWayStartingPosition.forward); // make reuseable helper? 
+
+           // PlayerRig.SetPositionAndRotation(correctWayStartingPosition.position, correctWayStartingPosition.rotation); // 
+            SafesitePlayerPositioner.Instance.MoveToStandingPosition(correctWayStartingPosition.transform);
 
             Camera.main.transform.localPosition = (Vector3.zero);
             StartCoroutine(StartCorrectWayResetRoutine());
@@ -279,7 +270,6 @@ namespace SafeSite.Scenarios.FallingObjects
 
         private IEnumerator StartCorrectWayResetRoutine()
         {
-
             // Voiceover Lucky One
             VoiceoverHandler.Instance.PlayVoiceOver("correct_almost_crushed");
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
@@ -308,7 +298,7 @@ namespace SafeSite.Scenarios.FallingObjects
 
         private IEnumerator WaveToBanksmanRoutine()
         {
-            banksmanController.HighlightBanksnan(true);
+            banksmanController.HighlightBanksman(true);
 
             VoiceoverHandler.Instance.PlayVoiceOver("correct_banksman_intro");
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
@@ -328,16 +318,19 @@ namespace SafeSite.Scenarios.FallingObjects
             banksmanController.TurnTowardPlayerAndWave();
 
             VoiceoverHandler.Instance.PlayVoiceOver("correct_stay_where_you_are");
+
+            banksmanController.BanksmanWait();
+
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
 
-            // Play Banksman Audio
             craneController.CraneLoadCross();
 
-            VoiceoverHandler.Instance.PlayVoiceOver("correct_waiting_speech_1");
-            yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
+            //VoiceoverHandler.Instance.PlayVoiceOver("correct_waiting_speech_1");
+            yield return VoiceoverHandler.Instance.PlayAndWait("correct_waiting_speech_1");
+            //yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
 
-            VoiceoverHandler.Instance.PlayVoiceOver("correct_waiting_speech_2");
-            yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
+            yield return VoiceoverHandler.Instance.PlayAndWait("correct_waiting_speech_2");
+         //   yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
 
             //FInish
             yield return new WaitForSeconds(10);
@@ -358,6 +351,8 @@ namespace SafeSite.Scenarios.FallingObjects
             // You're good to cross
             VoiceoverHandler.Instance.PlayVoiceOver("correct_good_to_cross");
             yield return new WaitUntil(() => !SafeSiteAudioManager.Instance.IsVoiceOverPlayingCurrently);
+
+            banksmanController.ReturnToTalking();
 
             // Middle Teleport Point Appears
             returnTeleportNodes[0].SetActive(true);

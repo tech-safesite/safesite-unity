@@ -16,7 +16,7 @@ namespace SafeSite.Scenarios.FallingObjects
         [SerializeField]
         private GameObject highlightObject;
 
-        public void HighlightBanksnan(bool highlighted)
+        public void HighlightBanksman(bool highlighted)
         {
             highlightObject.SetActive(highlighted);
         }
@@ -24,9 +24,13 @@ namespace SafeSite.Scenarios.FallingObjects
         public void TurnTowardPlayerAndWave()
         {
             animator.SetTrigger("BanksmanTurn");
-            HighlightBanksnan(false);
-            // Temp look at constraint?
-            // Turn Face Player on?
+            HighlightBanksman(false);
+        }
+
+        public void BanksmanWait()
+        {
+            animator.SetTrigger("BanksmanWait");
+            HighlightBanksman(false);
         }
 
         public void HandWaveReceived()
@@ -39,7 +43,10 @@ namespace SafeSite.Scenarios.FallingObjects
             return handWaveReceived;
         }
 
-
+        public void ReturnToTalking()
+        {
+            animator.SetTrigger("BackToTalking");
+        }
     }
 
 
